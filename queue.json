@@ -1,0 +1,219 @@
+{
+ "organizationId": "6b0b9ff6332752e51a3615f1",
+ "note": "Posts waiting for a free Buffer slot (free plan: 10 scheduled at a time). Earliest dueAt first.",
+ "items": [
+  {
+   "id": "p1-dolliole-ig",
+   "dueAt": "2026-11-30T19:15:00-06:00",
+   "video": "https://raw.githubusercontent.com/sruth01/sensational-breakdown-media/main/ef1/short_dolliole.mp4",
+   "channelId": "6b0ba34d8541f09ecbde5883",
+   "service": "instagram",
+   "text": "Can Essence be Essence anywhere else? A New Orleans local answers.\n\nFull breakdown on YouTube: Sensational Breakdown (link in bio). Real data. Real facts. No feelings.\n#EssenceFest #NewOrleans #NOLA #EssenceFestival #BlackCulture #SensationalBreakdown",
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true,
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "p1-dolliole-tt",
+   "dueAt": "2026-11-30T19:15:00-06:00",
+   "video": "https://raw.githubusercontent.com/sruth01/sensational-breakdown-media/main/ef1/short_dolliole.mp4",
+   "channelId": "6b0ba3728541f09ecbde5dc6",
+   "service": "tiktok",
+   "text": "Can Essence be Essence anywhere else? A New Orleans local answers. Full breakdown on YouTube: Sensational Breakdown. #EssenceFest #NewOrleans #NOLA #BlackCulture #SensationalBreakdown",
+   "metadata": {
+    "tiktok": {
+     "title": "Can Essence be Essence anywhere else?",
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "p1-deal-yt",
+   "dueAt": "2026-12-01T19:15:00-06:00",
+   "video": "https://raw.githubusercontent.com/sruth01/sensational-breakdown-media/main/ef1/short_deal.mp4",
+   "channelId": "6b0ba1b28541f09ecbde4b82",
+   "service": "youtube",
+   "text": "Essence asked for $10–12M. New Orleans offered about $3M. Here's how the deal fell apart.\n\nFull breakdown: Essence Festival: What Went Wrong? on youtube.com/@SensationalBreakdown\nAll sources are listed in the full video's description. Real data. Real facts. No feelings.\n#EssenceFest #NewOrleans #NOLA #SensationalBreakdown #shorts",
+   "metadata": {
+    "youtube": {
+     "type": "short",
+     "title": "Essence Asked for $10–12M. New Orleans Offered ~$3M. #Shorts",
+     "categoryId": "25",
+     "isAiGenerated": true,
+     "madeForKids": false
+    }
+   }
+  },
+  {
+   "id": "p1-deal-ig",
+   "dueAt": "2026-12-01T19:15:00-06:00",
+   "video": "https://raw.githubusercontent.com/sruth01/sensational-breakdown-media/main/ef1/short_deal.mp4",
+   "channelId": "6b0ba34d8541f09ecbde5883",
+   "service": "instagram",
+   "text": "Essence asked for $10–12M. New Orleans offered about $3M. Here's how the deal fell apart.\n\nFull breakdown on YouTube: Sensational Breakdown (link in bio). Real data. Real facts. No feelings.\n#EssenceFest #NewOrleans #NOLA #EssenceFestival #BlackCulture #SensationalBreakdown",
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true,
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "p1-deal-tt",
+   "dueAt": "2026-12-01T19:15:00-06:00",
+   "video": "https://raw.githubusercontent.com/sruth01/sensational-breakdown-media/main/ef1/short_deal.mp4",
+   "channelId": "6b0ba3728541f09ecbde5dc6",
+   "service": "tiktok",
+   "text": "Essence asked for $10–12M. New Orleans offered about $3M. Here's how the deal fell apart. Full breakdown on YouTube: Sensational Breakdown. #EssenceFest #NewOrleans #NOLA #BlackCulture #SensationalBreakdown",
+   "metadata": {
+    "tiktok": {
+     "title": "Essence asked for $10-12M. NOLA offered ~$3M",
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "p1-locals-yt",
+   "dueAt": "2026-12-02T19:15:00-06:00",
+   "video": "https://raw.githubusercontent.com/sruth01/sensational-breakdown-media/main/ef1/short_locals.mp4",
+   "channelId": "6b0ba1b28541f09ecbde4b82",
+   "service": "youtube",
+   "text": "Did Essence leave New Orleans locals out? We checked the receipts.\n\nFull breakdown: Essence Festival: What Went Wrong? on youtube.com/@SensationalBreakdown\nAll sources are listed in the full video's description. Real data. Real facts. No feelings.\n#EssenceFest #NewOrleans #Juvenile #SensationalBreakdown #shorts",
+   "metadata": {
+    "youtube": {
+     "type": "short",
+     "title": "Did Essence Leave New Orleans Locals Out? The Receipts #Shorts",
+     "categoryId": "25",
+     "isAiGenerated": true,
+     "madeForKids": false
+    }
+   }
+  },
+  {
+   "id": "p1-locals-ig",
+   "dueAt": "2026-12-02T19:15:00-06:00",
+   "video": "https://raw.githubusercontent.com/sruth01/sensational-breakdown-media/main/ef1/short_locals.mp4",
+   "channelId": "6b0ba34d8541f09ecbde5883",
+   "service": "instagram",
+   "text": "Did Essence leave New Orleans locals out? We checked the receipts.\n\nFull breakdown on YouTube: Sensational Breakdown (link in bio). Real data. Real facts. No feelings.\n#EssenceFest #NewOrleans #Juvenile #EssenceFestival #BlackCulture #SensationalBreakdown",
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true,
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "p1-locals-tt",
+   "dueAt": "2026-12-02T19:15:00-06:00",
+   "video": "https://raw.githubusercontent.com/sruth01/sensational-breakdown-media/main/ef1/short_locals.mp4",
+   "channelId": "6b0ba3728541f09ecbde5dc6",
+   "service": "tiktok",
+   "text": "Did Essence leave New Orleans locals out? We checked the receipts. Full breakdown on YouTube: Sensational Breakdown. #EssenceFest #NewOrleans #Juvenile #BlackCulture #SensationalBreakdown",
+   "metadata": {
+    "tiktok": {
+     "title": "Did Essence leave New Orleans locals out?",
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "p2-deadheat-yt",
+   "dueAt": "2026-12-03T12:15:00-06:00",
+   "video": "https://raw.githubusercontent.com/sruth01/sensational-breakdown-media/main/ef2/short4.mp4",
+   "channelId": "6b0ba1b28541f09ecbde4b82",
+   "service": "youtube",
+   "text": "Only one city feels like New Orleans. Heat 1 ended in a dead heat.\n\nFull breakdown: Essence Festival: Will It Survive Without New Orleans? on youtube.com/@SensationalBreakdown\nAll sources are listed in the full video's description. Real data. Real facts. No feelings.\n#EssenceFest #NewOrleans #Atlanta #SensationalBreakdown #shorts",
+   "metadata": {
+    "youtube": {
+     "type": "short",
+     "title": "Dead Heat: Only One City Feels Like New Orleans #Shorts",
+     "categoryId": "25",
+     "isAiGenerated": true,
+     "madeForKids": false
+    }
+   }
+  },
+  {
+   "id": "p2-deadheat-ig",
+   "dueAt": "2026-12-03T12:15:00-06:00",
+   "video": "https://raw.githubusercontent.com/sruth01/sensational-breakdown-media/main/ef2/short4.mp4",
+   "channelId": "6b0ba34d8541f09ecbde5883",
+   "service": "instagram",
+   "text": "Only one city feels like New Orleans. Heat 1 ended in a dead heat.\n\nFull breakdown on YouTube: Sensational Breakdown (link in bio). Real data. Real facts. No feelings.\n#EssenceFest #NewOrleans #Atlanta #EssenceFestival #BlackCulture #SensationalBreakdown",
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true,
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "p2-deadheat-tt",
+   "dueAt": "2026-12-03T12:15:00-06:00",
+   "video": "https://raw.githubusercontent.com/sruth01/sensational-breakdown-media/main/ef2/short4.mp4",
+   "channelId": "6b0ba3728541f09ecbde5dc6",
+   "service": "tiktok",
+   "text": "Only one city feels like New Orleans. Heat 1 ended in a dead heat. Full breakdown on YouTube: Sensational Breakdown. #EssenceFest #NewOrleans #Atlanta #BlackCulture #SensationalBreakdown",
+   "metadata": {
+    "tiktok": {
+     "title": "Only one city feels like New Orleans",
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "p1-money-yt",
+   "dueAt": "2026-12-03T19:15:00-06:00",
+   "video": "https://raw.githubusercontent.com/sruth01/sensational-breakdown-media/main/ef1/short_money.mp4",
+   "channelId": "6b0ba1b28541f09ecbde4b82",
+   "service": "youtube",
+   "text": "What does New Orleans actually lose without Essence? The $321.9M number, broken down.\n\nFull breakdown: Essence Festival: What Went Wrong? on youtube.com/@SensationalBreakdown\nAll sources are listed in the full video's description. Real data. Real facts. No feelings.\n#EssenceFest #NewOrleans #NOLA #SensationalBreakdown #shorts",
+   "metadata": {
+    "youtube": {
+     "type": "short",
+     "title": "What Does New Orleans Actually Lose Without Essence? #Shorts",
+     "categoryId": "25",
+     "isAiGenerated": true,
+     "madeForKids": false
+    }
+   }
+  },
+  {
+   "id": "p1-money-ig",
+   "dueAt": "2026-12-03T19:15:00-06:00",
+   "video": "https://raw.githubusercontent.com/sruth01/sensational-breakdown-media/main/ef1/short_money.mp4",
+   "channelId": "6b0ba34d8541f09ecbde5883",
+   "service": "instagram",
+   "text": "What does New Orleans actually lose without Essence? The $321.9M number, broken down.\n\nFull breakdown on YouTube: Sensational Breakdown (link in bio). Real data. Real facts. No feelings.\n#EssenceFest #NewOrleans #NOLA #EssenceFestival #BlackCulture #SensationalBreakdown",
+   "metadata": {
+    "instagram": {
+     "type": "reel",
+     "shouldShareToFeed": true,
+     "isAiGenerated": true
+    }
+   }
+  },
+  {
+   "id": "p1-money-tt",
+   "dueAt": "2026-12-03T19:15:00-06:00",
+   "video": "https://raw.githubusercontent.com/sruth01/sensational-breakdown-media/main/ef1/short_money.mp4",
+   "channelId": "6b0ba3728541f09ecbde5dc6",
+   "service": "tiktok",
+   "text": "What does New Orleans actually lose without Essence? The $321.9M number, broken down. Full breakdown on YouTube: Sensational Breakdown. #EssenceFest #NewOrleans #NOLA #BlackCulture #SensationalBreakdown",
+   "metadata": {
+    "tiktok": {
+     "title": "What does New Orleans actually lose?",
+     "isAiGenerated": true
+    }
+   }
+  }
+ ]
+}
